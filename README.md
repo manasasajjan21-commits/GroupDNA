@@ -71,3 +71,13 @@ The project generates a structured report containing group statistics, participa
 Manasa
 
 B.Tech – Artificial Intelligence and Machine Learning
+
+## Project Output
+
+### Final Report – Part 1
+
+![GroupDNA Output 1](GroupDNA_Output_1.png)
+
+### Final Report – Part 2
+
+![GroupDNA Output 2](GroupDNA_Output_2.png)
